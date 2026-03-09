@@ -29,10 +29,10 @@ Server runs at: **http://localhost:5000**
 
 | Role    | Email                    | Password   |
 |---------|--------------------------|------------|
-| Admin   | admin@bido.in            | BIDO@2024  |
-| Manager | manager@bido.in          | BIDO@2024  |
-| Fellow  | rahul.gupta@bido.in      | BIDO@2024  |
-| Mentor  | sunita.patel@mentor.bido.in | BIDO@2024 |
+| Admin   | vinayyerola@gmail.com           | BIDO@2024  |
+| Manager | vinayyerola @gmail.com          | BIDO@2024  |
+| Fellow  | vinayyerola @gmail.com           | BIDO@2024  |
+| Mentor  | vinayyerola @gmail.com           | BIDO@2024 |
 
 ---
 
